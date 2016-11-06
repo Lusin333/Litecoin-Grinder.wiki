@@ -1,0 +1,3 @@
+Welcome to the Litecoin-Grinder wiki!
+
+The Litecoin Grinder was created by a person with legit programming skills that wanted to help people mine Litecoins easily, because mining Litecoins required a lot of technical stuff that made no sense for the average human.
