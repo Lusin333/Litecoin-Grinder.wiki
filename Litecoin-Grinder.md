@@ -4,4 +4,4 @@ The Litecoin Grinder was created by a person with legit programming skills that 
 
 
 Here is a video tutorial on how to use the Litecoin Grinder. Enjoy all those legit Litecoins!
-[Litecoin Grinder Video Tutorial](https://youtu.be/4lyEszcP6rQ)
+https://youtu.be/4lyEszcP6rQ
